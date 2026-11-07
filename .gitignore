@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Large data / generated artifacts (do not commit)
+data/
+*.tif
+*.tiff
+results/dataset/
+results/*/checkpoints/
+results/logs/
+results/*/predictions_*.npz
+predictions/
+maps/
+tests/_tmp_e2e/
+
+# Tooling / generated local state
+.freebuff/
+configs/*.json
+
+# OS
+.DS_Store
+Thumbs.db
